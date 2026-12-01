@@ -11,9 +11,6 @@ Module : Arrays - Easy/Medium
 5. Merge Sorted Arrays - done
 6. Move Zeros - done
 7. Max Consecutive Ones - progress
-8. Missing Number - progress
-9. Single Number - progress 
-
-
-
+8. Missing Number - done
+9. Single Number - done
 
