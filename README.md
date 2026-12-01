@@ -7,10 +7,10 @@ Module : Arrays - Easy/Medium
 1. Remove Duplicates - done 
 2. Remove Element - done
 3. Reverse String - done
-4. Best Time to Buy and Sell Stocks - progress
+4. Best Time to Buy and Sell Stocks - done
 5. Merge Sorted Arrays - done
 6. Move Zeros - done
-7. Max Consecutive Ones - progress
+7. Max Consecutive Ones - done
 8. Missing Number - done
 9. Single Number - done
 
